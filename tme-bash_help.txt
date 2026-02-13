@@ -1,0 +1,8 @@
+=================================== HELP ===================================
+
+help   : Display this list of commands and what they do
+exit   : Quit the current TME session
+mkcmd  : Create a custom command which can execute script or start a command
+         line application
+delete : Delete a file or directory
+find   : Search for all files with the specified parameters
